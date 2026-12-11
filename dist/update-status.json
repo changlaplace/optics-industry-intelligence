@@ -1,6 +1,6 @@
 {
-  "last_successful_run_at": "2026-12-08T03:28:03+00:00",
-  "next_automatic_run_at": "2026-12-11T03:28:03+00:00",
+  "last_successful_run_at": "2026-12-11T07:08:35+00:00",
+  "next_automatic_run_at": "2026-12-14T07:08:35+00:00",
   "cadence_hours": 72,
   "partial_success": true
 }
