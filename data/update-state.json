@@ -1,41 +1,41 @@
 {
   "version": 2,
-  "last_scheduled_run_at": "2026-12-11T07:08:35+00:00",
+  "last_scheduled_run_at": "2026-12-15T11:09:26+00:00",
   "sources": {
     "https://www.apple.com/careers": {
       "name": "Apple Careers",
-      "content_hash": "459afef813a301df68a29c6ed89b6506cc5a795da58c23b2c30bbac852f97ea1",
-      "processed_at": "2026-12-11T06:56:08+00:00"
+      "content_hash": "e988f06003f4f6812df2631d86f454f4cca3cb0a9dbf53262d4f1de9b81e08f6",
+      "processed_at": "2026-12-15T11:04:15+00:00"
     },
     "https://www.google.com/about/careers": {
       "name": "Google Careers",
-      "content_hash": "46695b3372e37f39bfdfcbd3b539e547fcea7e7d75eb0c6b878426875abd4ac1",
-      "processed_at": "2026-12-11T06:58:05+00:00"
+      "content_hash": "f47f9fc167459cb75ec9349c8e7fde865ab30064e0dda7c5c377d1858a617077",
+      "processed_at": "2026-12-15T11:05:44+00:00"
     },
     "https://jobs.careers.microsoft.com/": {
       "name": "Microsoft Careers",
-      "content_hash": "601cf5a6c21e938e8414ac1620470ed93a4ea401182860958776f2aea33a72d4",
-      "processed_at": "2026-12-11T06:52:05+00:00"
+      "content_hash": "f4298dd47768c22896fbf8d07c833e15c107c4806e014d8691d261a72b71f97a",
+      "processed_at": "2026-12-15T11:01:33+00:00"
     },
     "https://www.amazon.jobs/": {
       "name": "Amazon Jobs",
-      "content_hash": "fbf321495c6d54862c8cfe52f859f9b4dfbb5667c84796ff848b29d526c002d9",
-      "processed_at": "2026-12-11T06:55:59+00:00"
+      "content_hash": "46e03e177df3fdf659b778311df89618e3a820608452af70b13d78b1ba3cff87",
+      "processed_at": "2026-12-15T11:04:12+00:00"
     },
     "https://careers.snap.com/": {
       "name": "Snap Careers",
-      "content_hash": "c372698022c6c7591972606feb5408f4c67a90ba1c1e634b32851527d33ffd8b",
-      "processed_at": "2026-12-11T06:48:45+00:00"
+      "content_hash": "903218411b526244de6ec690f025f1ae57d3101ae4abbd721d9f22923dbb2919",
+      "processed_at": "2026-12-15T10:59:18+00:00"
     },
     "https://www.asml.com/en/careers": {
       "name": "ASML Careers",
-      "content_hash": "5d85b6cd8bd28575c5239b86cc4320839548d09b6115ec099ffb367589d8d63e",
-      "processed_at": "2026-12-11T06:56:13+00:00"
+      "content_hash": "ecaf548a8d629ebfc0cf2cef9120e1ab11e96fa9657ec5fe4495e75d714ae2e3",
+      "processed_at": "2026-12-15T11:04:15+00:00"
     },
     "https://www.zeiss.com/careers.html": {
       "name": "ZEISS Careers",
-      "content_hash": "8d685a306f0343fa169dfef626b751fabdcebb1d374e9dbaca3ff5f1993a823b",
-      "processed_at": "2026-12-11T07:08:35+00:00"
+      "content_hash": "30a9d61589d334c1c4235ac5a122fce0f35261bb36a8049181113e957d47a499",
+      "processed_at": "2026-12-15T11:09:26+00:00"
     },
     "https://careers.kla.com/": {
       "name": "KLA Careers",
@@ -49,8 +49,8 @@
     },
     "https://www.coherent.com/company/careers": {
       "name": "Coherent Careers",
-      "content_hash": "79fb0bb1f3e0e409a55396d36ab8e39222e620862b354aadd9252de4ba3385ff",
-      "processed_at": "2026-12-11T06:56:27+00:00"
+      "content_hash": "f6b2f53b6e715d785756311d7267d60373168efc8e1420fa72bd5d7a5c2b7bf4",
+      "processed_at": "2026-12-15T11:04:21+00:00"
     },
     "https://careers.lumentum.com/": {
       "name": "Lumentum Careers",
@@ -74,13 +74,13 @@
     },
     "https://ayarlabs.com/careers": {
       "name": "Ayar Labs Careers",
-      "content_hash": "6c29dcaeba670b66e40531535fdeaa1ae4e143fe59a1f7115b6f539c42cd9c36",
-      "processed_at": "2026-12-11T06:48:02+00:00"
+      "content_hash": "764ce2eda05fe222b027a75f6819987edd3c5aa56da140426cd3e8c8469fddac",
+      "processed_at": "2026-12-15T10:58:46+00:00"
     },
     "https://www.psiquantum.com/careers": {
       "name": "PsiQuantum Careers",
-      "content_hash": "de65cc51c5207e7ed63d869a8e1ba118302b68a7db0d935a5f6a7eed76419a99",
-      "processed_at": "2026-12-11T07:07:39+00:00"
+      "content_hash": "ef451057cea7b9a9737e6948a640a964ad8ee890358ad53846cf0bf7e39f2221",
+      "processed_at": "2026-12-15T11:08:50+00:00"
     },
     "https://www.magicleap.com/careers": {
       "name": "Magic Leap Careers",
@@ -109,18 +109,18 @@
     },
     "https://spie.org/news": {
       "name": "SPIE News",
-      "content_hash": "0ac2f18fe90bf8b16a540f55ebd348a83a141ff1a8b996006350446f03efef6b",
-      "processed_at": "2026-12-11T06:54:32+00:00"
+      "content_hash": "c8ea26297a0849f9fbb285f0f836bb891402b93fec7d4d011cd4fcb1006fa3ec",
+      "processed_at": "2026-12-15T11:03:20+00:00"
     },
     "https://www.nvidia.com/en-us/about-nvidia/careers": {
       "name": "NVIDIA Careers",
-      "content_hash": "1a4c15d5e3f80e9951f510ab490746795ed494aab33374e8765edbc60c4f9011",
-      "processed_at": "2026-12-04T21:48:48+00:00"
+      "content_hash": "3369c2a729125d52f35af63e6e807e8ecdcab8d215820b2ac56a141783131c4c",
+      "processed_at": "2026-12-15T11:07:19+00:00"
     },
     "https://www.anduril.com/careers": {
       "name": "Anduril Careers",
-      "content_hash": "732933d72fccd266071559082e5829ee12e1b36c987607d0d68aded0534c0503",
-      "processed_at": "2026-12-11T06:56:08+00:00"
+      "content_hash": "c71ac9d3ccdff0341c5ad8fa97580b77e3fbb8505e056f5fcaa053538ef7d19c",
+      "processed_at": "2026-12-15T11:04:12+00:00"
     },
     "https://hyperlightcorp.com/": {
       "name": "Hyperlight",
@@ -129,28 +129,28 @@
     },
     "https://careers.ti.com/en/sites/CX/jobs": {
       "name": "Texas Instruments Photonics Jobs",
-      "content_hash": "1717cc058af8e010acf35e6d03962d8a38a4c3e3dc116ee6902cb28fcab8fa1a",
-      "processed_at": "2026-12-11T06:48:53+00:00"
+      "content_hash": "c11c22b7695937046700eada1e59a675e12dff36036ab4fd12d34ab9f38fd316",
+      "processed_at": "2026-12-15T10:59:23+00:00"
     },
     "https://corningjobs.corning.com/go/Engineering/7684300": {
       "name": "Corning Engineering Jobs",
-      "content_hash": "dcf96b38cc79e9d96c6739c3f48c8dd2677fe5988a84df7c4b030c363c7588d8",
-      "processed_at": "2026-12-11T06:49:11+00:00"
+      "content_hash": "6b8d5e7f59a3d6701288b784a91763d2cbc60eb4a7205fc97b0a68885b24dcc6",
+      "processed_at": "2026-12-15T10:59:51+00:00"
     },
     "https://career.huawei.com/en": {
       "name": "Huawei Careers",
-      "content_hash": "f889aa320a58ba3cb30b58e83b807bc931cbf53926feee1f7f251495ccbf9722",
-      "processed_at": "2026-12-11T06:48:52+00:00"
+      "content_hash": "5a9bb8bccd414ecc730e3ddec302b08e4b8d4201d09cbd120ddcbcec915ae8ac",
+      "processed_at": "2026-12-15T10:59:21+00:00"
     },
     "https://tinyphoton.com/we/jobs": {
       "name": "Tinyphoton (\u5c0f\u5149\u5b50) Careers",
-      "content_hash": "e8eccd707d6994dbceca81308676e68678412824ef6254c656f61e4624a12507",
-      "processed_at": "2026-12-11T06:54:33+00:00"
+      "content_hash": "ac1d08eb3adb467a98361505859d5eaa9ea4bc51943ce08f7ff5000e9b6fe504",
+      "processed_at": "2026-12-15T11:03:21+00:00"
     },
     "https://www.accelink.com/en": {
       "name": "Accelink Technologies Careers",
-      "content_hash": "66ecd734dff1dfc644da195dc76ee63080c3842d2dbbdd926d0ea0f7a5a1864c",
-      "processed_at": "2026-12-11T06:55:04+00:00"
+      "content_hash": "42e8e10de29b8478337b1726f415d70912df9ec08f629475d588ccf3a47f10c5",
+      "processed_at": "2026-12-15T11:03:44+00:00"
     },
     "https://luminwave.com.cn/": {
       "name": "LuminWave (\u6d1b\u5fae\u79d1\u6280) Careers",
@@ -159,13 +159,13 @@
     },
     "https://www.brillnics.com/career": {
       "name": "Brillnics Careers",
-      "content_hash": "4e630417ebff699995d66c09c95fadf0bc3d92f628ed9447ecf78188e1cf5f0b",
-      "processed_at": "2026-12-11T06:56:15+00:00"
+      "content_hash": "c9b43f6e3a82893b647062b869a29dfaf0035c2dadd12f4c874cee4cc98a42df",
+      "processed_at": "2026-12-15T11:04:23+00:00"
     },
     "https://www.huawei.com/en/news": {
       "name": "Huawei News",
-      "content_hash": "dcdb5613c8d855ebf97cf2144b57122a285f711aedf76c3dd5ca988218aceee7",
-      "processed_at": "2026-12-11T06:58:31+00:00"
+      "content_hash": "671b152281912a14cb44b6fc762f05faa25925c548c4e47567fec48368798c80",
+      "processed_at": "2026-12-15T11:06:01+00:00"
     },
     "https://www.goeroptics.com/": {
       "name": "Goertek Optics (\u6b4c\u5c14\u5149\u5b66) Careers",
@@ -174,18 +174,18 @@
     },
     "https://www.metacareers.com/": {
       "name": "Meta Careers",
-      "content_hash": "394a83c8de66c4e8ccb6e2ff24e98cdb5716912b6d573d7ed039b2be19625934",
-      "processed_at": "2026-12-11T06:59:54+00:00"
+      "content_hash": "357e8db9c5e9bb7f3fc2ca391d3a21d665245ae43be144180d38b021a1a6a062",
+      "processed_at": "2026-12-15T11:07:13+00:00"
     },
     "https://www.oeabt.com/": {
       "name": "Oeabt (\u57fa\u5ea7\u5149\u5b66) Careers",
-      "content_hash": "a8775ad730e6935c91af8505419c0aeaf0e6c4af80f644cff294c5ac6e3c3caa",
-      "processed_at": "2026-12-11T07:01:48+00:00"
+      "content_hash": "20e00a689be96b7fc5fd6b6f17eecec4c55731889ea000e1ab130b902bbcf421",
+      "processed_at": "2026-12-15T11:08:23+00:00"
     },
     "https://www.sunnyaiot.com/": {
       "name": "Sunny Optical Intelligent Optics (\u821c\u5b87\u667a\u80fd\u5149\u5b66) Careers",
-      "content_hash": "c8d071017d2f2d33cc7cf9f135468053ea592e2281570465227cee460186af9b",
-      "processed_at": "2026-12-11T07:08:24+00:00"
+      "content_hash": "5972237f5ddd1468cdf8b2ec38dc4de0cd0bf107553e19b5823ef71c1e578344",
+      "processed_at": "2026-12-15T11:09:20+00:00"
     },
     "https://www.cspctech.com/": {
       "name": "CSPC (\u56fd\u79d1\u5149\u82af) Careers",
@@ -194,13 +194,13 @@
     },
     "https://acacia-inc.com/acacia-advantage/careers": {
       "name": "Acacia Careers",
-      "content_hash": "75b490cb89418b0d28e533d5f4f84b52eb17fdd1efd21881e9dd2134beb08067",
-      "processed_at": "2026-12-11T06:46:08+00:00"
+      "content_hash": "d675da24311aed43a9f55db56a566350252997ce7c82f84cad13b22c7201a055",
+      "processed_at": "2026-12-15T10:57:38+00:00"
     },
     "https://abrisatechnologies.com/about/careers": {
       "name": "Abrisa Technologies Careers",
-      "content_hash": "a64624f97e9938d2974a6c79581595f7cc6baeafebe5806000491e4f01c20918",
-      "processed_at": "2026-12-11T06:46:25+00:00"
+      "content_hash": "28c343df87eecdab45f49dfd31766da5d855a6cd7bb03980dfe9cf27db686e6b",
+      "processed_at": "2026-12-15T10:57:49+00:00"
     },
     "https://4dtechnology.com/about-4d-technology/jobs": {
       "name": "4D Technology Careers",
@@ -214,8 +214,8 @@
     },
     "https://atom-computing.com/careers": {
       "name": "Atom Computing Careers",
-      "content_hash": "1bbee703c93f424c9e191c9a4b2992814d1c40099fdab0b5096e60ff62e691ad",
-      "processed_at": "2026-12-11T06:46:59+00:00"
+      "content_hash": "35d7bf98620b95fa13388e27fe0e2db66eb456aab577a089d5581603731721c8",
+      "processed_at": "2026-12-15T10:58:28+00:00"
     },
     "https://alluxa.com/careers/apply-now": {
       "name": "Alluxa Careers",
@@ -224,8 +224,8 @@
     },
     "https://careers.bio-rad.com/jobs/search": {
       "name": "Bio-Rad Scientific Careers",
-      "content_hash": "f35d064cd5a61003f93920c053ce120eee90e5791640979622460d7426a116e6",
-      "processed_at": "2026-12-11T06:48:03+00:00"
+      "content_hash": "a0ad318b6490192d1012fa4fbe5ae0a58f7ed57f68edb4a44776a95e55833cf6",
+      "processed_at": "2026-12-15T10:58:48+00:00"
     },
     "https://careers.evidentscientific.com/": {
       "name": "Evident Scientific Careers",
@@ -234,18 +234,18 @@
     },
     "https://careers.l3harris.com/en/search_jobs/optical/4832/1/search-jobs": {
       "name": "L3Harris Optical Jobs",
-      "content_hash": "3d14491fe72d8bbf2acce560ba8b6585a536149d675f482ac43045fb79f75b61",
-      "processed_at": "2026-12-11T06:48:35+00:00"
+      "content_hash": "5e6e9cf6e00904ab8d59ae7827c7ef132d27e30aa191d72588ea484d8a902c6e",
+      "processed_at": "2026-12-15T10:59:13+00:00"
     },
     "https://careers.cisco.com/global/en/c/product-and-engineering-jobs": {
       "name": "Cisco Optical Engineering Jobs",
-      "content_hash": "8ae2d43f640f62d637c62a981a3a2c93d6ef945feb526df24e2b23be217587a4",
-      "processed_at": "2026-12-11T06:48:44+00:00"
+      "content_hash": "25453ed4dd7b1efb9a83495f1c1d03105989c9c18ba3bb52c82ed9d030dc80c8",
+      "processed_at": "2026-12-15T10:58:52+00:00"
     },
     "https://careers.leonardodrs.com/go/Engineering-and-Engineering-Support/9728600": {
       "name": "Leonardo DRS Engineering Careers",
-      "content_hash": "f618c5ba288a424c86d32731e60300eb3f41d56776bf0a884d0bde6e3a38df97",
-      "processed_at": "2026-12-11T06:48:52+00:00"
+      "content_hash": "f43606d4bf7c2ef88789263d6f7a4a8d1affa60370cc0fc9d9d7354b1f160a74",
+      "processed_at": "2026-12-15T10:59:21+00:00"
     },
     "https://escooptics.com/pages/careers": {
       "name": "Esco Optics Careers",
@@ -254,28 +254,28 @@
     },
     "https://gf.com/careers": {
       "name": "GlobalFoundries Careers",
-      "content_hash": "10676c30b7384e0cb03627e2192d209de8ed2b21ce9cde9d0b4934dcc07688bd",
-      "processed_at": "2026-12-11T06:50:28+00:00"
+      "content_hash": "e48c4ff9c3137418c453739d1aacb859e84ed44b5c11f77a5dbfc948d3f6879a",
+      "processed_at": "2026-12-15T11:00:09+00:00"
     },
     "https://careers.veeco.com/": {
       "name": "Veeco Careers",
-      "content_hash": "a352e146232a48f20f9414214a8640de59832df179cf91c8391f05f882e4cadf",
-      "processed_at": "2026-12-08T03:11:09+00:00"
+      "content_hash": "f47ad539f30c1ed463641ed00e83d2e0c6ed29b25a0df13f46825d3d4afadb03",
+      "processed_at": "2026-12-15T11:00:49+00:00"
     },
     "https://credosemi.com/about-credo/careers": {
       "name": "Credo Careers",
-      "content_hash": "c415b18cfea18b1abb6a7fadd4210911a27c1e8fe1fbda097d0f8f6bfda5c455",
-      "processed_at": "2026-12-11T06:49:42+00:00"
+      "content_hash": "0da08afc35302ccb4b2578a6f75330ad0671300ae5f58d83750156ed4fbf4977",
+      "processed_at": "2026-12-15T10:59:41+00:00"
     },
     "https://infleqtion.com/careers": {
       "name": "Infleqtion Careers",
-      "content_hash": "21b16e1f9fdc3d384de62fc645e3375e853b70996bda8f757da6fe42aa833039",
-      "processed_at": "2026-12-11T06:50:50+00:00"
+      "content_hash": "0289ffbdaf3ac609c629b3d7f1990336fed0b962b9a7934c620daa72583c2157",
+      "processed_at": "2026-12-15T11:00:43+00:00"
     },
     "https://idexcorporation.jobs/": {
       "name": "IDEX Health and Science Jobs",
-      "content_hash": "5a8c1393f72e288d17073cdea4d255f1ac993a29b25e8c3027d092e90e435426",
-      "processed_at": "2026-12-11T06:50:30+00:00"
+      "content_hash": "23ce0286dca783152cd00119bd8cefe0d1b23e856d859cf247517cf2b67546a4",
+      "processed_at": "2026-12-15T11:00:22+00:00"
     },
     "https://inradoptics.com/contact-us/careers": {
       "name": "Inrad Optics Careers",
@@ -284,38 +284,38 @@
     },
     "https://job-boards.greenhouse.io/ionq": {
       "name": "IonQ Jobs",
-      "content_hash": "fc6740c42128033f19cfc394c1cfe1d5e468bad3db139489e14d365f85c71fa7",
-      "processed_at": "2026-12-11T06:50:58+00:00"
+      "content_hash": "3f5427ccba3056ab3c613d7870cda24d86d0cc6fb4b776e691f5545b7ba9039a",
+      "processed_at": "2026-12-15T11:00:55+00:00"
     },
     "https://jmloptical.com/careers": {
       "name": "JML Optical Careers",
-      "content_hash": "9034cb67197e89612a61e6d77c06d63c14b8236e2788a0c40fc1e19ba98777f7",
-      "processed_at": "2026-12-11T06:51:34+00:00"
+      "content_hash": "184889929c3cda347d44a6c5d90203daa458d01508e40c279fc45df48f84cc80",
+      "processed_at": "2026-12-15T11:01:05+00:00"
     },
     "https://jobs.ametek.com/go/Zygo/8890600": {
       "name": "ZYGO Optical Jobs",
-      "content_hash": "4117769ee3d4f5ab4a7ce4e480c0a2bbfbda08240058301dfba1371a7a4a1367",
-      "processed_at": "2026-12-11T06:51:23+00:00"
+      "content_hash": "26e009d2d15123ee81f9fac89d754def9e03f23eaeb36957914473649c12ccb8",
+      "processed_at": "2026-12-15T11:01:23+00:00"
     },
     "https://jobs.baesystems.com/global/en/search-results": {
       "name": "BAE Systems US Engineering Jobs",
-      "content_hash": "bbc4e07693f7e0656784e34a89b608fb74ef9adc04598603c9ab8fee7a04cf19",
-      "processed_at": "2026-12-11T06:51:36+00:00"
+      "content_hash": "067ac3f205a4584598c9a9e1d936646782cfc25b26d738c9130675ed06396e2c",
+      "processed_at": "2026-12-15T11:00:57+00:00"
     },
     "https://jobs.danaher.com/global/en/leica-microsystems": {
       "name": "Leica Microsystems Jobs",
-      "content_hash": "df4bba601a77d6712cef9b6327f889b80fc41df748e4851444374f08c3bddd81",
-      "processed_at": "2026-12-11T06:51:52+00:00"
+      "content_hash": "4d185f5ee837a30ee78a19dd0877746db93f00715bc19f1e6023b879741c9af2",
+      "processed_at": "2026-12-15T11:01:34+00:00"
     },
     "https://jobs.excelitas.com/?locale=en_US": {
       "name": "Excelitas Photonics Jobs",
-      "content_hash": "abf54dbdd658f7b37ae084eb140dd09941437e6d0ce13cb07bf1deb7aa9c87bf",
-      "processed_at": "2026-12-11T06:52:13+00:00"
+      "content_hash": "3ca938b21a3266d082024e2ecfe15e8d910827546fb3ec40463fb15b1f96dcdb",
+      "processed_at": "2026-12-15T11:01:55+00:00"
     },
     "https://jobs.lever.co/lumotive": {
       "name": "Lumotive Jobs",
-      "content_hash": "f973113175a1f09f48000a92a07813e7b101e10feb8e0a858a24ced5d15d29b0",
-      "processed_at": "2026-12-11T06:51:45+00:00"
+      "content_hash": "16dd54fd7b465a952b4c44e9ced0c8a5e3531f59769a2db6ca84e57532c0e9de",
+      "processed_at": "2026-12-15T11:01:41+00:00"
     },
     "https://jobs.keysight.com/talent": {
       "name": "Keysight Optical Jobs",
@@ -324,18 +324,18 @@
     },
     "https://lacroixoptics.com/careers": {
       "name": "LaCroix Precision Optics Careers",
-      "content_hash": "7fee68c15d4759001d809d048f07274d9554f7477c9e75ba4ff4f0bbb9acfef4",
-      "processed_at": "2026-12-11T06:52:29+00:00"
+      "content_hash": "c5b3f3635c640dbb82501634ece118202ce55c2cccb7c59b3ac98ee0a876c2d8",
+      "processed_at": "2026-12-15T11:01:52+00:00"
     },
     "https://novanta.com/careers-culture": {
       "name": "Novanta Careers",
-      "content_hash": "668a06b21f777a3464a2611da7afd1a23659c9e0d0e5031503f42e23b60ab103",
-      "processed_at": "2026-12-11T06:53:02+00:00"
+      "content_hash": "7cfcbb9f4dac75b26d627e4fc379e72b0fe0f35066b757118cdd063ace18f696",
+      "processed_at": "2026-12-15T11:02:30+00:00"
     },
     "https://metalenz.com/careers": {
       "name": "Metalenz Careers",
-      "content_hash": "19d825be514dc6e40f303ac7b70af4b788fb0b85434487a2400261aca811528e",
-      "processed_at": "2026-12-11T06:53:22+00:00"
+      "content_hash": "4dd75e1d02c23aa6e05a580647d91765c33ea8e9c51b1ba19cb972b4ec15a840",
+      "processed_at": "2026-12-15T11:02:08+00:00"
     },
     "https://openlightphotonics.com/careers": {
       "name": "OpenLight Careers",
@@ -344,13 +344,13 @@
     },
     "https://ontoinnovation.com/careers": {
       "name": "Onto Innovation Careers",
-      "content_hash": "12627a9d39addbe856250eb27865a9b94cd4b136c9ba88b8f68354fff7a44dcd",
-      "processed_at": "2026-12-11T06:53:52+00:00"
+      "content_hash": "8d864beb3acc47019618120b1d0debb9736b51149d22e99703a2c38e8a13e3fa",
+      "processed_at": "2026-12-15T11:02:46+00:00"
     },
     "https://oem.flir.com/about/careers": {
       "name": "Teledyne FLIR OEM Careers",
-      "content_hash": "0e48bc97426b806d0e4f9f9e6e49e1f28dc6f69330a5f7357b160160cebd6bbb",
-      "processed_at": "2026-12-11T06:53:34+00:00"
+      "content_hash": "03a255c7fd1202fdb98dceb148b82262df1dbfcc521c66a93f25b645b4ef70a0",
+      "processed_at": "2026-12-15T11:02:38+00:00"
     },
     "https://ouster.applytojob.com/apply": {
       "name": "Ouster Jobs",
@@ -359,13 +359,13 @@
     },
     "https://qedtech.com/about-qed/careers": {
       "name": "QED Technologies Careers",
-      "content_hash": "7aa8cb42fc75a693f26374a79f6ac38fb1229079ffebec4e829c8f342fd60472",
-      "processed_at": "2026-12-11T06:53:56+00:00"
+      "content_hash": "76603de4e2391c941efe057c434df0bffe25bedeb2283465bfd32b59262996ed",
+      "processed_at": "2026-12-15T11:02:55+00:00"
     },
     "https://perkinsprecision.com/about/careers": {
       "name": "Perkins Precision Developments Careers",
-      "content_hash": "5e13e657207ae1067b64feccba27122da7a37c8388ccad9bf7d8c08cbdb319f9",
-      "processed_at": "2026-12-11T06:54:05+00:00"
+      "content_hash": "cd4bc2063aa68ff59841188ab56d2736a96e6f93d11b852fe5cbb1ed714d53ba",
+      "processed_at": "2026-12-15T11:02:53+00:00"
     },
     "https://reynardcorp.com/careers-open-positions": {
       "name": "Reynard Corporation Careers",
@@ -374,13 +374,13 @@
     },
     "https://silc.com/join-us": {
       "name": "SiLC Technologies Careers",
-      "content_hash": "60f0f1571edf7ff16c06a31e2fbf61b7d900911fb74f5e46c2ccdd95b461ff83",
-      "processed_at": "2026-12-11T06:54:20+00:00"
+      "content_hash": "d4a8930497d5ed9c56c0de44e441ec766e6fb6592be6cf0de948ccf1199d3070",
+      "processed_at": "2026-12-15T11:03:09+00:00"
     },
     "https://sydor.com/apprenticeship": {
       "name": "Sydor Optics Apprenticeship and Careers",
-      "content_hash": "48da049b34a56b99b84dacfe77b58c231b83a25cd5c35fd7c1a3ec1432f08cd8",
-      "processed_at": "2026-12-11T06:54:21+00:00"
+      "content_hash": "77e50157fc533bf2185b3557c63cc208ced32185f35e43ebde244f3c4d165129",
+      "processed_at": "2026-12-15T11:03:10+00:00"
     },
     "https://laserstar.net/careers": {
       "name": "LaserStar Technologies Careers",
@@ -389,18 +389,18 @@
     },
     "https://syntecoptics.com/careers": {
       "name": "Syntec Optics Careers",
-      "content_hash": "60e33e4741a39e5528cfa2351b39f68cb26bec4b3b8cf1bb7b7959bd63fd2a98",
-      "processed_at": "2026-12-11T06:54:35+00:00"
+      "content_hash": "0054f2a09d7c05869df175d978a26dd31ed0c82f5d2f9b861156dc3b3ae03c81",
+      "processed_at": "2026-12-15T11:03:21+00:00"
     },
     "https://voyantphotonics.com/careers": {
       "name": "Voyant Photonics Careers",
-      "content_hash": "8cade8170dd01a907d3dee39cc90d33913ca5748cde2d90f5e14fb314178c7e0",
-      "processed_at": "2026-12-11T06:54:48+00:00"
+      "content_hash": "72c93c6b583e47fe73e31bdf032f940abe1769c47107704f9bdbdfb6e20d939a",
+      "processed_at": "2026-12-15T11:03:31+00:00"
     },
     "https://toweroptical.com/career-opportunities": {
       "name": "Tower Optical Careers",
-      "content_hash": "2f3e861cbaaf96682bed55ed2c44743b3676dd4a845de931afe803ef90bc51bc",
-      "processed_at": "2026-12-08T03:16:06+00:00"
+      "content_hash": "b6db0108a84613c7aa26423ad43d51c6ed340984eb903574ec2086e885938b1f",
+      "processed_at": "2026-12-15T11:03:34+00:00"
     },
     "https://www.accesslaser.com/careers": {
       "name": "Access Laser Careers",
@@ -414,13 +414,13 @@
     },
     "https://www.aeye.ai/careers": {
       "name": "AEye Careers",
-      "content_hash": "a88b6da46706e33636d9c3cc4eda6872a2c603eb93108f7ad6e46f6c60b95f2e",
-      "processed_at": "2026-12-11T06:55:30+00:00"
+      "content_hash": "17e124cdf360f263e1212cad07b788b099cb6dc5e7498dc91ba3b399da565f47",
+      "processed_at": "2026-12-15T11:03:45+00:00"
     },
     "https://www.aeva.com/careers": {
       "name": "Aeva Careers",
-      "content_hash": "b2fb04fd086b78b4fa0f04c7eb80d603baa57b75829a551dac6146523a830c11",
-      "processed_at": "2026-12-11T06:55:59+00:00"
+      "content_hash": "d0de3fbed9e82d1ea4108ae93eb03f929ffd93381f005a5d1054765da618754c",
+      "processed_at": "2026-12-15T11:04:09+00:00"
     },
     "https://rpmclasers.com/careers": {
       "name": "RPMC Lasers Careers",
@@ -429,8 +429,8 @@
     },
     "https://www.bruker.com/en/careers.html": {
       "name": "Bruker Careers",
-      "content_hash": "e80be0c00ae3ffc855311c0c27ec7e0f24d6c73d1e8ab232c55b833d2dc097d3",
-      "processed_at": "2026-12-11T06:56:19+00:00"
+      "content_hash": "5e8ac4a144fc528b74b419a621b14c6ba7624d2b18df0f5409f80e8970eed418",
+      "processed_at": "2026-12-15T11:04:17+00:00"
     },
     "https://www.digilens.com/careers": {
       "name": "DigiLens Careers",
@@ -439,43 +439,43 @@
     },
     "https://www.edmundoptics.com/company/careers": {
       "name": "Edmund Optics Careers",
-      "content_hash": "53e3a57a083aebb169fd8252cd62f8dab5c1a0134dcb641e446fb00b732c5365",
-      "processed_at": "2026-12-11T06:57:53+00:00"
+      "content_hash": "91a1e33db1d9605ca0771229485aabf542a0a6e7909c66158f7d4f80361f6127",
+      "processed_at": "2026-12-15T11:05:37+00:00"
     },
     "https://www.ga.com/careers": {
       "name": "General Atomics Careers",
-      "content_hash": "bfb7fe082dbaf5970aba1bf697e480b9243a59cf53a134d0f14bde9cd4451024",
-      "processed_at": "2026-12-11T06:58:05+00:00"
+      "content_hash": "dff103a93c81172120d7055d2c6df5ade3addb29f91aae09a27a384ce062fbe1",
+      "processed_at": "2026-12-15T11:05:44+00:00"
     },
     "https://www.hamamatsu.com/us/en/our-company/hamamatsu-careers.html": {
       "name": "Hamamatsu Photonics USA Careers",
-      "content_hash": "093265acbd491296f5954b42bc69bf13ae0dd8cbbb284ff35ad221ff51a3674f",
-      "processed_at": "2026-12-11T06:58:20+00:00"
+      "content_hash": "94af0c9f6291fc4d9bc1cabd7fee3166cf1bd8a45c3e259b36f4ae1c89ad23f8",
+      "processed_at": "2026-12-15T11:05:52+00:00"
     },
     "https://www.kopin.com/about/careers": {
       "name": "Kopin Careers",
-      "content_hash": "8a487c58c4e745fd051374706863978d6e3ae88d6d455b533c7a3da2566df696",
-      "processed_at": "2026-12-11T06:58:46+00:00"
+      "content_hash": "32858e22e9a784c0a21b96a0e972b435097693edeffd2197daf87ad17137a887",
+      "processed_at": "2026-12-15T11:06:31+00:00"
     },
     "https://www.ipgphotonics.com/company/careers": {
       "name": "IPG Photonics Careers",
-      "content_hash": "2eceda9a9f79666c2ab6aedc0df46e91730a3d4e2d26e83cf7f809752efadd01",
-      "processed_at": "2026-12-11T06:58:39+00:00"
+      "content_hash": "c7d6dbdb062c924f61de4ecdcc30013645d05f637e27c19b991848d8a4c881b8",
+      "processed_at": "2026-12-15T11:06:08+00:00"
     },
     "https://www.inphenix.com/careers": {
       "name": "InPhenix Careers",
-      "content_hash": "4c870b5daf9c93c1528048f312d26a0a574c1e81d3ebf86e2ce22e25c3c4d25c",
-      "processed_at": "2026-12-08T03:21:05+00:00"
+      "content_hash": "2ac8f202763eb9904437dc4bf8a3ad119f381b8477f27c3865baa638073e3704",
+      "processed_at": "2026-12-15T11:06:23+00:00"
     },
     "https://www.laserphotonics.com/careers": {
       "name": "Laser Photonics Careers",
-      "content_hash": "72e9c4cfbb77200b857542a516d374bdb93075ce1c2cb75c4b82f71e09566a07",
-      "processed_at": "2026-12-11T06:59:15+00:00"
+      "content_hash": "97001ad7dc0c92eaa292cafd8738a22ee84c099c73fe34a827463c2f53cf0a5a",
+      "processed_at": "2026-12-15T11:06:51+00:00"
     },
     "https://www.lightpath.com/careers": {
       "name": "LightPath Technologies Careers",
-      "content_hash": "3d60e1a5cc53b3f568daf43b6ea9edfca2a87f05712a70cfeaf6af0d02188548",
-      "processed_at": "2026-12-11T06:59:30+00:00"
+      "content_hash": "145d3f07e065c956f4799b05dab2a734c83fabe5c5635c1e9efb12f5826fec38",
+      "processed_at": "2026-12-15T11:07:00+00:00"
     },
     "https://www.lightwavelogic.com/careers": {
       "name": "Lightwave Logic Careers",
@@ -489,18 +489,18 @@
     },
     "https://www.lockheedmartinjobs.com/category/electro-optical-engineering-jobs/694/57607/1": {
       "name": "Lockheed Martin Electro-Optical Jobs",
-      "content_hash": "da45e6d3c4d74f2200bc8eb4bfde7ec7eecaee9aba8c469389deb3d7a005ec04",
-      "processed_at": "2026-12-11T06:59:31+00:00"
+      "content_hash": "1cb824382d25154edc8c8b2801757070e01eee7b78e801d156dede0b49942b8b",
+      "processed_at": "2026-12-15T11:07:01+00:00"
     },
     "https://www.lunainc.com/careers": {
       "name": "Luna Innovations Careers",
-      "content_hash": "3ad35def39cecdd17df6c474d9be07f74f90a325d0d19e8e26de605a9d0a9eb6",
-      "processed_at": "2026-12-11T06:59:31+00:00"
+      "content_hash": "befede4a1c5ec9a21442f38b5b6ea4337ba098b6dc455204722e8e7ed186ff0c",
+      "processed_at": "2026-12-15T11:07:01+00:00"
     },
     "https://www.macom.com/about-macom/careers": {
       "name": "MACOM Careers",
-      "content_hash": "4280b344eac8753bb7bf40527103fd1dc6cf9c06cd235848d7af68a7f1a40580",
-      "processed_at": "2026-12-11T06:59:38+00:00"
+      "content_hash": "1ac7334eb1f2c24e3a5b68d8bce62fa761fb83ba1f0079175933df7273412dd9",
+      "processed_at": "2026-12-15T11:07:05+00:00"
     },
     "https://www.mza.com/careers": {
       "name": "MZA Associates Careers",
@@ -509,18 +509,18 @@
     },
     "https://www.materion.com/careers": {
       "name": "Materion Careers",
-      "content_hash": "d61988a3f0a6dbb738126d5593e0ec4ef4a6124e964a31981838b7aab9783fe7",
-      "processed_at": "2026-12-11T06:59:48+00:00"
+      "content_hash": "5f0ca15c7b97ddee4c678f628abd5d5cc67a1f9c3df70168bc41cb725f428c17",
+      "processed_at": "2026-12-15T11:07:09+00:00"
     },
     "https://www.nlight.net/careers": {
       "name": "nLIGHT Careers",
-      "content_hash": "69527058eb67f26300a3cde0527a3809383715f5225eb85d7a44518ebc422ddf",
-      "processed_at": "2026-12-11T07:00:00+00:00"
+      "content_hash": "e2ad9d002ccc87d5ba2873f1108d25e39ae50cf98c90024a659e293f5d4a1d9e",
+      "processed_at": "2026-12-15T11:07:18+00:00"
     },
     "https://www.northropgrumman.com/careers/optical": {
       "name": "Northrop Grumman Optical Careers",
-      "content_hash": "f33ae9ce6daf89865f8713dc794d88e006db36d4d7552e591ac2b1c57e279a59",
-      "processed_at": "2026-12-11T07:00:02+00:00"
+      "content_hash": "f50e22dbe63a0d73abd4f45992cce6d3977757fb1241b162e3eb7d699413789a",
+      "processed_at": "2026-12-15T11:07:19+00:00"
     },
     "https://www.meadowlark.com/careers": {
       "name": "Meadowlark Optics Careers",
@@ -529,38 +529,38 @@
     },
     "https://www.optikos.com/company/careers": {
       "name": "Optikos Careers",
-      "content_hash": "cd0498c070cdedb12e5c9f7b4ff4a7a7d1c452e154627004ed22a0efece3c60b",
-      "processed_at": "2026-12-11T07:04:44+00:00"
+      "content_hash": "c2a609a967226c217c73931fb8c2afbbff069b1436ed3da09ee28fef9e10104a",
+      "processed_at": "2026-12-15T11:07:32+00:00"
     },
     "https://www.optimaxsi.com/careers": {
       "name": "Optimax Systems Careers",
-      "content_hash": "966127637b36ab455c21a6459e289aa483f30d88ac8bac158462384f1c2649be",
-      "processed_at": "2026-12-11T07:04:51+00:00"
+      "content_hash": "df2ff540c87bfdf0734b66e9b8f841f761a32985b1036cb53f8355e223684c91",
+      "processed_at": "2026-12-15T11:08:25+00:00"
     },
     "https://www.optipro.com/about/careers": {
       "name": "OptiPro Systems Careers",
-      "content_hash": "71693ddb3f4c8eaa3a066f4711560e518609f3688cbbf2d24b4b6396944325d9",
-      "processed_at": "2026-12-11T07:05:01+00:00"
+      "content_hash": "f47762577108ebbb0d85ff7f698708dc8dcdfbee8c53ab05723c7345060fbef3",
+      "processed_at": "2026-12-15T11:08:29+00:00"
     },
     "https://www.pfgoptics.com/pfg-optics-careers": {
       "name": "PFG Precision Optics Careers",
-      "content_hash": "689f36d91b3a8b038cf2b6ba8cb5759c1d5b69c7b4585e865915ec712456216d",
-      "processed_at": "2026-12-11T07:05:14+00:00"
+      "content_hash": "efb8bce87dbe909c4c9d04cbc98b463c431f7bd2f7bb367d8072c051a8471e49",
+      "processed_at": "2026-12-15T11:08:35+00:00"
     },
     "https://www.onsemi.com/company/careers": {
       "name": "onsemi Imaging Careers",
-      "content_hash": "5ea1e86364ef06798e2c0c156c09795fe8f88fedc16a1b2c16b4d8e9664ac3b5",
-      "processed_at": "2026-12-11T07:04:14+00:00"
+      "content_hash": "67be3ecdf86b4f7539e71c613f6570e4ad78b4d17fe12ee3c110f16b0f736216",
+      "processed_at": "2026-12-15T11:08:17+00:00"
     },
     "https://www.ovt.com/careers": {
       "name": "OmniVision Careers",
-      "content_hash": "00e840fb0eff0e4315c2bcd10d72be06e4a962e3a23a450c2b54d4f7abc8d0db",
-      "processed_at": "2026-12-11T07:07:00+00:00"
+      "content_hash": "3dad9de2a3a15dffb136cf6599d27d050dc885fc1ffa730ecb2106af009b2f6d",
+      "processed_at": "2026-12-15T11:08:41+00:00"
     },
     "https://www.photonix.com/employment-opportunities": {
       "name": "Photonics Industries Careers",
-      "content_hash": "fcc82eb86daffb395ff45b08f0136d3b6a70832bc50cbdff3c804fd4e62c5d1b",
-      "processed_at": "2026-11-16T23:19:19+00:00"
+      "content_hash": "3eccb1e866beeee9e8c31b8f84545cf2c2b7388c1560cc0128bb5fd0364e8b14",
+      "processed_at": "2026-12-15T11:08:47+00:00"
     },
     "https://www.quintessent.com/careers": {
       "name": "Quintessent Careers",
@@ -569,13 +569,13 @@
     },
     "https://www.quera.com/careers": {
       "name": "QuEra Careers",
-      "content_hash": "e288292c8fbd56b5c84b3b55b959062c5a5b9ad8793e25fefb36b8c6b22c80b5",
-      "processed_at": "2026-12-11T07:08:04+00:00"
+      "content_hash": "013aee31b14a11efcd33f3fa066a4e9a4f6340947fba97f27270e38e095a941c",
+      "processed_at": "2026-12-15T11:09:07+00:00"
     },
     "https://www.powertechnology.com/careers": {
       "name": "Power Technology Careers",
-      "content_hash": "f34fa896dd8db8a96196f9a53303f1deae9ba5c20532fc2148f51275544fdca3",
-      "processed_at": "2026-12-11T07:07:35+00:00"
+      "content_hash": "0486fce552e821b97ea825f9afcafa1ee111209a62d9ae641b0e8dcd397e56fc",
+      "processed_at": "2026-12-15T11:09:15+00:00"
     },
     "https://www.qunnect.inc/contact": {
       "name": "Qunnect Careers and Company",
@@ -604,8 +604,8 @@
     },
     "https://www.vuzix.com/pages/careers": {
       "name": "Vuzix Careers",
-      "content_hash": "be05b9a73b45800113da43bdc988c0c20759c2b94f500473122fae7b23706f90",
-      "processed_at": "2026-11-13T21:00:48+00:00"
+      "content_hash": "58f4de8e76d422c5cc946ad764686d649be9e5fb8287f55947417e954128fffe",
+      "processed_at": "2026-12-15T11:09:15+00:00"
     },
     "https://www.xscapephotonics.com/join-us": {
       "name": "Xscape Photonics Careers",
@@ -614,8 +614,8 @@
     },
     "https://www.poci.com/careers": {
       "name": "Precision Optics Corporation Careers",
-      "content_hash": "e9d983abce87d807e2ed1f8b72c08f21bbdf665258106e196143cde0f6572839",
-      "processed_at": "2026-12-11T07:07:20+00:00"
+      "content_hash": "92d1a227a085c88b043208b3009e08f70634f8da735c8add16f611c2cfc7e282",
+      "processed_at": "2026-12-15T11:08:44+00:00"
     },
     "https://www.intl-lighttech.com/company/careers": {
       "name": "International Light Technologies Careers",
@@ -648,5 +648,5 @@
       "processed_at": "2026-12-11T06:59:31+00:00"
     }
   },
-  "last_successful_run_at": "2026-12-11T07:08:35+00:00"
+  "last_successful_run_at": "2026-12-15T11:09:26+00:00"
 }
